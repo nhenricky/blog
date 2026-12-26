@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página pessoal de Natã Henrique.">
+  <title>Natã Henrique</title>
+
+  <style>
+    :root {
+      --background: #ffffff;
+      --foreground: #171717;
+      --muted: #777777;
+      --content-width: 760px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    main {
+      width: min(var(--content-width), calc(100% - 48px));
+      margin: 0 auto;
+      padding: clamp(64px, 12vh, 120px) 0 80px;
+    }
+
+    h1 {
+      margin: 0 0 56px;
+      font-size: clamp(2rem, 5vw, 2.5rem);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+    }
+
+    p {
+      margin: 0 0 34px;
+      font-size: clamp(1.35rem, 3.5vw, 2rem);
+      line-height: 1.42;
+      letter-spacing: -0.018em;
+    }
+
+    footer {
+      margin-top: 72px;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+    }
+
+    @media (max-width: 480px) {
+      main {
+        width: calc(100% - 44px);
+        padding-top: 72px;
+      }
+
+      h1 {
+        margin-bottom: 48px;
+      }
+
+      p {
+        line-height: 1.4;
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Natã Henrique</h1>
+    </header>
+
+    <section>
+      <p>
+        Olá, sou Natã Henrique. Atualmente, curso a graduação em Ciências
+        Contábeis. Paralelamente aos estudos, aproveito os momentos oportunos
+        para investigar questões práticas e desenvolver soluções funcionais
+        por meio da programação.
+      </p>
+
+      <p>
+        Meus interesses abrangem diferentes campos do conhecimento, com
+        especial atenção à computação, à robótica e ao desenvolvimento websites e aplicativos funcionais, bem como à filosofia e à teologia.
+      </p>
+    </section>
+
+    <footer>
+      Vida longa e próspera 🖖
+    </footer>
+  </main>
+</body>
+</html>
